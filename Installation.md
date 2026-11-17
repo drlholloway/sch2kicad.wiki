@@ -57,6 +57,7 @@ It finds `kicad-cli` and your library tables in KiCad's standard places. If your
 are somewhere else, set:
 
 - `KICAD_CLI`: the path to `kicad-cli`.
-- `KICAD_CONFIG_HOME`: the folder holding KiCad's `sym-lib-table` and `fp-lib-table`.
+- `KICAD_CONFIG_HOME`: KiCad's configuration folder. The tool looks inside its `10.0` folder for `sym-lib-table` and `fp-lib-table`.
+- `KICAD_SHARED_SUPPORT`: KiCad's shared data folder, which holds the stock symbol libraries.
 
 Next: [[Converting a schematic]].

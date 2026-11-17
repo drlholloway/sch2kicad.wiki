@@ -24,7 +24,8 @@ uv tool install --editable /path/to/sch2kicad
 ## `kicad-cli` is not found
 
 Install KiCad 10. If it is in an unusual place, set `KICAD_CLI` to the path of
-`kicad-cli`, and `KICAD_CONFIG_HOME` to the folder holding your library tables.
+`kicad-cli`, and `KICAD_CONFIG_HOME` to KiCad's configuration folder (the one that
+contains the `10.0` folder with your library tables).
 
 ## NOT READY: a pinout is unknown
 
